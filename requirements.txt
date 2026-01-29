@@ -1,0 +1,18 @@
+# Video Tools Dependencies
+# Install with: pip install -r requirements.txt
+
+# Video downloader
+yt-dlp>=2024.1.0
+
+# Whisper transcription with GPU support
+openai-whisper>=20231117
+
+# PyTorch with CUDA support (for GPU acceleration)
+# Install separately with: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# Or for CUDA 12.x: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# FFmpeg is also required (system dependency)
+# Ubuntu/Debian: sudo apt install ffmpeg
+# Arch: sudo pacman -S ffmpeg

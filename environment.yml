@@ -1,0 +1,11 @@
+name: video-tools
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg
+  - nodejs
+  - pip:
+    - yt-dlp>=2024.1.0
+    - openai-whisper>=20231117
